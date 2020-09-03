@@ -55,7 +55,7 @@ Response status code and body format:
 }
 ```
 
-#### 4. As an author, add a friend request: ``/friendrequest/  POST`` 
+#### 4. As an author, add a friend request: ``/friendrequest  POST`` 
 Request format:
 ```
 {
